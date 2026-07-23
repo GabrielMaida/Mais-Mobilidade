@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Design System Tokens & Custom Modern CSS (Nesting & Custom Properties) */
+:root {
+  --color-brand-green: #10B981;
+  --color-brand-green-dark: #059669;
+  --color-brand-whatsapp: #25D366;
+  --color-brand-navy: #0F172A;
+  --color-brand-slate: #334155;
+  --color-brand-bg-light: #F8FAFC;
+  --radius-card: 1.25rem;
+  --shadow-soft: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+}
+
+/* Modern CSS Reset & Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Modern CSS Nesting for FAQ Accordion & Micro-interactions */
+.faq-item {
+  border-radius: var(--radius-card);
+  transition: all 0.3s ease;
+
+  & details {
+    & summary {
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+      &::-webkit-details-marker {
+        display: none;
+      }
+    }
+
+    &[open] {
+      & summary {
+        color: var(--color-brand-green-dark);
+        & .faq-icon {
+          transform: rotate(180deg);
+        }
+      }
+    }
+  }
+}
+
+/* Sticky Mobile Bottom Bar animation */
+.mobile-sticky-bar {
+  animation: slideUp 0.4s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

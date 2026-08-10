@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth overflow-x-hidden">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10B981">
   <title>Mais Mobilidade | Transporte Seguro, Pontual e Acompanhamento Dedicado</title>
   <meta name="description" content="Serviço de transporte seguro e acompanhamento dedicado para idosos e consultas médicas. Muito mais que um táxi: pontualidade, auxílio e tranquilidade para sua família.">
   
@@ -18,19 +19,19 @@
     body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white pb-24 md:pb-0">
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white pb-24 md:pb-0 overflow-x-hidden w-full max-w-full">
 
   <!-- 1. HEADER (Sticky Navbar) -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-slate-100 shadow-sm transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-slate-100 shadow-sm transition-all duration-300 w-full overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       <!-- Logo / Marca -->
-      <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-emerald-500 rounded-lg p-1">
-        <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white font-extrabold text-xl shadow-md shadow-emerald-600/30 group-hover:scale-105 transition-transform">
+      <a href="#" class="flex items-center justify-center sm:justify-start gap-2 sm:gap-3 group focus:outline-none focus:ring-2 focus:ring-emerald-500 rounded-lg p-1">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white font-extrabold text-lg sm:text-xl shadow-md shadow-emerald-600/30 group-hover:scale-105 transition-transform shrink-0">
           M+
         </div>
-        <div class="flex flex-col">
-          <span class="font-extrabold text-xl sm:text-2xl tracking-tight text-slate-900 leading-none">Mais<span class="text-emerald-600">Mobilidade</span></span>
-          <span class="text-[10px] font-semibold tracking-wider text-slate-500 uppercase">Transporte & Acompanhamento</span>
+        <div class="flex flex-col text-center sm:text-left">
+          <span class="font-extrabold text-lg sm:text-2xl tracking-tight text-slate-900 leading-none">Mais<span class="text-emerald-600">Mobilidade</span></span>
+          <span class="text-[9px] sm:text-[10px] font-semibold tracking-wider text-slate-500 uppercase">Transporte & Acompanhamento</span>
         </div>
       </a>
 
@@ -38,100 +39,102 @@
       <a href="https://wa.me/5511977139747?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mais%20Mobilidade%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20um%20agendamento/transporte." 
          target="_blank" 
          rel="noopener noreferrer"
-         class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-lg shadow-emerald-600/25 hover:shadow-emerald-600/40 transition-all transform hover:-translate-y-0.5 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2">
+         class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold p-2.5 sm:px-6 sm:py-3 rounded-full shadow-lg shadow-emerald-600/25 hover:shadow-emerald-600/40 transition-all transform hover:-translate-y-0.5 text-xs sm:text-base focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 shrink-0">
         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.154 4.215 4.297-1.127z"/>
         </svg>
-        <span class="hidden xs:inline">Falar no</span> WhatsApp
+        <span class="hidden sm:inline">Falar no WhatsApp</span>
       </a>
     </div>
   </header>
 
-  <main>
+  <main class="w-full overflow-x-hidden">
     <!-- 2. HERO SECTION -->
-    <section class="relative pt-8 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+    <section class="relative pt-8 pb-16 lg:pt-16 lg:pb-24 overflow-hidden w-full">
       <!-- Background Elements -->
       <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-50 via-slate-50 to-slate-50"></div>
-      <div class="absolute top-1/4 right-0 w-96 h-96 bg-emerald-100/50 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+      <div class="absolute top-1/4 right-0 w-72 h-72 lg:w-96 lg:h-96 bg-emerald-100/50 rounded-full blur-3xl -z-10 pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center justify-items-center lg:justify-items-start">
           
-          <!-- Texto & Ações -->
-          <div class="lg:col-span-7 space-y-6 sm:space-y-8 text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 text-emerald-800 text-xs sm:text-sm font-semibold border border-emerald-200">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              Atendimento Humano e Pontualidade Garantida
+          <!-- Texto & Ações (Mobile First: Centralizado, LG: Esquerda) -->
+          <div class="col-span-1 lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left flex flex-col items-center lg:items-start justify-center lg:justify-start w-full">
+            
+            <div class="inline-flex items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 text-emerald-800 text-xs sm:text-sm font-semibold border border-emerald-200 mx-auto lg:mx-0">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+              Atendimento Humano e Pontualidade
             </div>
             
-            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight sm:leading-tight">
-              Transporte seguro, pontual e com <span class="text-emerald-600 underline decoration-emerald-300 underline-offset-8">acompanhamento dedicado.</span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight sm:leading-tight w-full text-center lg:text-left">
+              Transporte seguro, pontual e com <span class="text-emerald-600 underline decoration-emerald-300 underline-offset-8">acompanhamento.</span>
             </h1>
             
-            <p class="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl">
+            <p class="text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed max-w-2xl w-full text-center lg:text-left">
               Muito mais que um táxi. Oferecemos assistência no embarque, acompanhamento em consultas e tarefas do dia a dia.
             </p>
 
-            <!-- Botões de Ação Dupla -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <!-- Botões de Ação Dupla (Mobile: Empilhados 100%, SM: Lado a Lado) -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2 w-full">
               <!-- CTA 1: WhatsApp -->
               <a href="https://wa.me/5511977139747?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mais%20Mobilidade%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20um%20agendamento/transporte." 
                  target="_blank" 
                  rel="noopener noreferrer"
-                 class="flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl shadow-emerald-600/30 hover:shadow-emerald-600/50 transition-all transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                 class="w-full sm:w-auto flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-xl shadow-emerald-600/30 hover:shadow-emerald-600/50 transition-all transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24">
                   <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.154 4.215 4.297-1.127z"/>
                 </svg>
-                Agendar ou Pedir Agora
+                Agendar Agora
               </a>
 
               <!-- CTA 2: Ligar Diretamente -->
               <a href="tel:+5511977139747" 
-                 class="flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-800 font-bold text-lg px-8 py-4 rounded-2xl border-2 border-slate-200 shadow-sm hover:border-slate-300 transition-all focus:outline-none focus:ring-2 focus:ring-slate-400">
-                <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                 class="w-full sm:w-auto flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-800 font-bold text-base sm:text-lg px-6 py-4 rounded-2xl border-2 border-slate-200 shadow-sm hover:border-slate-300 transition-all focus:outline-none focus:ring-2 focus:ring-slate-400">
+                <svg class="w-6 h-6 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
                 </svg>
                 Ligar Diretamente
               </a>
             </div>
 
-            <!-- Destaques Rápidos -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-200/80 text-xs sm:text-sm font-medium text-slate-600">
-              <div class="flex items-center gap-2">
-                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-                <span>Aviso para a Família</span>
+            <!-- Destaques Rápidos (Mobile: Flex Column/Wrap Centralizado, LG: Esquerda) -->
+            <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-6 pt-4 border-t border-slate-200/80 text-xs sm:text-sm font-medium text-slate-600 w-full text-center lg:text-left">
+              <div class="flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                <span>Aviso para Família</span>
               </div>
-              <div class="flex items-center gap-2">
-                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+              <div class="flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                 <span>Motoristas Fixos</span>
               </div>
-              <div class="flex items-center gap-2 col-span-2 sm:col-span-1">
-                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-                <span>Auxílio com Bagagem/Andador</span>
+              <div class="flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                <span>Auxílio com Bagagem</span>
               </div>
             </div>
           </div>
 
-          <!-- Elemento Visual (Foto Real / Card em Destaque) -->
-          <div class="lg:col-span-5 relative">
-            <div class="relative mx-auto max-w-md lg:max-w-none">
+          <!-- Elemento Visual (Placeholder) -->
+          <div class="col-span-1 lg:col-span-5 relative w-full mt-6 lg:mt-0 flex justify-center">
+            <div class="relative mx-auto lg:mx-0 max-w-md w-full">
               <!-- Moldura Estilizada -->
               <div class="absolute -inset-2 bg-gradient-to-tr from-emerald-500 to-teal-400 rounded-3xl blur-xl opacity-30"></div>
               
-              <div class="relative bg-white p-3 sm:p-4 rounded-3xl shadow-2xl border border-slate-100">
+              <div class="relative bg-white p-2 sm:p-4 rounded-3xl shadow-2xl border border-slate-100">
+                <!-- TODO: Utilizar imagem final otimizada no formato .webp -->
                 <img id="hero-photo" 
-                     src="./assets/images/hero-driver.jpg" 
-                     alt="Motorista credenciado ao lado do veículo limpo e preparado" 
-                     class="w-full h-[380px] sm:h-[440px] object-cover rounded-2xl shadow-inner">
+                     src="./assets/images/carro.webp" 
+                     alt="Veículo Mais Mobilidade" 
+                     class="w-full h-[280px] sm:h-[380px] lg:h-[440px] object-cover rounded-2xl shadow-inner">
                 
                 <!-- Badge Flutuante no Card -->
-                <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-100 shadow-lg flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 flex-shrink-0">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md p-3 sm:p-4 rounded-xl border border-slate-100 shadow-lg flex items-center justify-center sm:justify-start gap-3 text-center sm:text-left">
+                  <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 shrink-0">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
                   </div>
                   <div>
-                    <p class="text-xs font-bold text-slate-900">Táxi Credenciado & Regulamentado</p>
-                    <p class="text-[11px] text-slate-500">Veículo higienizado, confortável e com ar-condicionado</p>
+                    <p class="text-xs sm:text-sm font-bold text-slate-900 leading-tight">Táxi Regulamentado</p>
+                    <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5 leading-tight">Veículo higienizado e confortável</p>
                   </div>
                 </div>
               </div>
@@ -143,41 +146,41 @@
     </section>
 
     <!-- 3. OS 3 SERVIÇOS PRINCIPAIS -->
-    <section id="servicos" class="py-16 bg-white border-y border-slate-100">
+    <section id="servicos" class="py-12 sm:py-16 bg-white border-y border-slate-100 w-full overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 flex flex-col items-center justify-center">
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight text-center">
             Nossos Serviços Principais
           </h2>
-          <p class="mt-4 text-base sm:text-lg text-slate-600">
+          <p class="mt-3 sm:mt-4 text-base sm:text-lg text-slate-600 text-center">
             Atendimento focado na necessidade real do passageiro, garantindo paciência, cuidado e total pontualidade.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch justify-items-center">
           
           <!-- Card 1 -->
-          <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between">
+          <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between text-center md:text-left items-center md:items-start w-full">
             <div>
-              <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0h4m-4 0v-4m0 0h4m-4 0V9m0 4h4m-4 0v4"/></svg>
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0h4m-4 0v-4m0 0h4m-4 0V9m0 4h4m-4 0v4"/></svg>
               </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-3">Acompanhamento Médico & Consultas</h3>
-              <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">Acompanhamento Médico & Consultas</h3>
+              <p class="text-slate-600 text-sm mb-5 sm:mb-6 leading-relaxed text-center md:text-left">
                 Transporte seguro e dedicado para clínicas, hospitais e exames sem pressa nem ansiedade.
               </p>
-              <ul class="space-y-3 text-sm text-slate-700 font-medium">
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <ul class="space-y-3 text-sm text-slate-700 font-medium text-center md:text-left w-full">
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Transporte pontual para clínicas e hospitais.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Auxílio no desembarque e acompanhamento até a recepção.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Tempo de espera garantido durante a consulta.</span>
                 </li>
               </ul>
@@ -185,26 +188,26 @@
           </div>
 
           <!-- Card 2 -->
-          <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between">
+          <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between text-center md:text-left items-center md:items-start w-full">
             <div>
-              <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 11h14l1 12H4L5 11z"/></svg>
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 11h14l1 12H4L5 11z"/></svg>
               </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-3">Apoio em Compras e Tarefas Diárias</h3>
-              <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">Apoio em Compras e Tarefas Diárias</h3>
+              <p class="text-slate-600 text-sm mb-5 sm:mb-6 leading-relaxed text-center md:text-left">
                 Suporte completo nas rotinas do dia a dia, com paciência e auxílio físico se necessário.
               </p>
-              <ul class="space-y-3 text-sm text-slate-700 font-medium">
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <ul class="space-y-3 text-sm text-slate-700 font-medium text-center md:text-left w-full">
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Ida a supermercados, bancos, farmácias ou cartórios.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Ajuda para carregar e acomodar sacolas e pertences.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Paciência e respeito ao tempo do passageiro.</span>
                 </li>
               </ul>
@@ -212,26 +215,26 @@
           </div>
 
           <!-- Card 3 -->
-          <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between">
+          <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100 hover:border-emerald-200 transition-all hover:shadow-xl group flex flex-col justify-between text-center md:text-left items-center md:items-start w-full">
             <div>
-              <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
               </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-3">Viagens & Deslocamentos Programados</h3>
-              <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">Viagens & Deslocamentos</h3>
+              <p class="text-slate-600 text-sm mb-5 sm:mb-6 leading-relaxed text-center md:text-left">
                 Tranquilidade em corridas urbanas, viagens regionais ou transfers para aeroportos.
               </p>
-              <ul class="space-y-3 text-sm text-slate-700 font-medium">
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <ul class="space-y-3 text-sm text-slate-700 font-medium text-center md:text-left w-full">
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Corridas urbanas, cidades vizinhas e aeroportos.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Agendamento prévio com horário fixo garantido.</span>
                 </li>
-                <li class="flex items-start gap-2">
-                  <svg class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <li class="flex flex-col md:flex-row items-center md:items-start justify-center md:justify-start gap-2">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                   <span>Veículo higienizado, confortável e com ar-condicionado.</span>
                 </li>
               </ul>
@@ -243,66 +246,66 @@
     </section>
 
     <!-- 4. POR QUE ESCOLHER A MAIS MOBILIDADE (Diferenciais Objetivos) -->
-    <section class="py-16 bg-slate-900 text-white relative overflow-hidden">
+    <section class="py-12 sm:py-16 bg-slate-900 text-white relative overflow-hidden w-full">
       <!-- Glow estético de fundo -->
-      <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 sm:w-96 sm:h-96 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 flex flex-col items-center justify-center">
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-center">
             Por Que Escolher a Mais Mobilidade?
           </h2>
-          <p class="mt-4 text-base sm:text-lg text-slate-300">
+          <p class="mt-3 sm:mt-4 text-base sm:text-lg text-slate-300 text-center">
             A tranquilidade que os aplicativos comuns de mobilidade não oferecem.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-stretch justify-items-center">
           
           <!-- Diferencial 1 -->
-          <div class="bg-slate-800/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          <div class="bg-slate-800/80 backdrop-blur-sm p-5 sm:p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all text-center sm:text-left flex flex-col items-center sm:items-start justify-start w-full">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto sm:mx-0 mb-4 shrink-0">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
             </div>
-            <h3 class="text-lg font-bold mb-2 text-white">Motoristas de Confiança</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              Atendimento feito exclusivamente por profissionais fixos, credenciados e com vasta experiência urbana.
+            <h3 class="text-base sm:text-lg font-bold mb-2 text-white text-center sm:text-left">Motoristas de Confiança</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed text-center sm:text-left">
+              Atendimento feito exclusivamente por profissionais fixos, credenciados e com experiência.
             </p>
           </div>
 
           <!-- Diferencial 2 (Diferencial da Família) -->
-          <div class="bg-slate-800/80 backdrop-blur-sm p-6 rounded-2xl border border-emerald-500/40 relative shadow-lg shadow-emerald-950/50">
-            <span class="absolute -top-3 right-4 bg-emerald-500 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">
+          <div class="bg-slate-800/80 backdrop-blur-sm p-5 sm:p-6 rounded-2xl border border-emerald-500/40 relative shadow-lg shadow-emerald-950/50 text-center sm:text-left flex flex-col items-center sm:items-start justify-start w-full mt-4 sm:mt-0">
+            <span class="absolute -top-3 left-1/2 -translate-x-1/2 sm:translate-x-0 sm:left-auto sm:right-4 bg-emerald-500 text-slate-950 font-extrabold text-[9px] sm:text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full whitespace-nowrap">
               Diferencial Exclusivo
             </span>
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto sm:mx-0 mb-4 shrink-0">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
             </div>
-            <h3 class="text-lg font-bold mb-2 text-white">Atualização para a Família</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
+            <h3 class="text-base sm:text-lg font-bold mb-2 text-white text-center sm:text-left">Atualização para a Família</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed text-center sm:text-left">
               Avisamos os filhos via WhatsApp sobre a chegada com segurança e a conclusão do compromisso.
             </p>
           </div>
 
           <!-- Diferencial 3 -->
-          <div class="bg-slate-800/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          <div class="bg-slate-800/80 backdrop-blur-sm p-5 sm:p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all text-center sm:text-left flex flex-col items-center sm:items-start justify-start w-full">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto sm:mx-0 mb-4 shrink-0">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
             </div>
-            <h3 class="text-lg font-bold mb-2 text-white">Paciência e Suporte</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              Auxílio com andadores, bengalas, sacolas e acomodação no veículo com total calma e segurança.
+            <h3 class="text-base sm:text-lg font-bold mb-2 text-white text-center sm:text-left">Paciência e Suporte</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed text-center sm:text-left">
+              Auxílio com andadores, bengalas, sacolas e acomodação no veículo com total segurança.
             </p>
           </div>
 
           <!-- Diferencial 4 -->
-          <div class="bg-slate-800/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <div class="bg-slate-800/80 backdrop-blur-sm p-5 sm:p-6 rounded-2xl border border-slate-700/80 hover:border-emerald-500/50 transition-all text-center sm:text-left flex flex-col items-center sm:items-start justify-start w-full">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto sm:mx-0 mb-4 shrink-0">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             </div>
-            <h3 class="text-lg font-bold mb-2 text-white">Sem Cancelamentos</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              Viagens agendadas com pontualidade rigorosa, sem a surpresa ou ansiedade de corridas canceladas.
+            <h3 class="text-base sm:text-lg font-bold mb-2 text-white text-center sm:text-left">Sem Cancelamentos</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed text-center sm:text-left">
+              Viagens agendadas com pontualidade rigorosa, sem a surpresa ou ansiedade de aplicativos.
             </p>
           </div>
 
@@ -310,53 +313,58 @@
       </div>
     </section>
 
-    <!-- 5. QUEM VAI TE LEVAR (Humanização dos Motoristas) -->
-    <section class="py-16 bg-slate-50">
+    <!-- 5. NOSSA EQUIPE DE CONFIANÇA -->
+    <section class="py-12 sm:py-16 bg-slate-50 w-full overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Conheça Seus Motoristas
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 flex flex-col items-center justify-center">
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight text-center">
+            Nossa Equipe de Confiança
           </h2>
-          <p class="mt-4 text-base sm:text-lg text-slate-600">
-            A confiança de saber exatamente quem estará ao volante para te atender ou cuidar do seu familiar.
+          <p class="mt-3 sm:mt-4 text-base sm:text-lg text-slate-600 text-center">
+            Profissionais fixos, credenciados e dedicados a oferecer a melhor experiência em mobilidade.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-7xl mx-auto items-stretch justify-items-center">
           
-          <!-- Motorista 1 (Fabio) -->
-          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
-            <img id="driver-photo-1"
-                 src="./assets/images/driver-1.jpg" 
-                 alt="Foto de Fabio, motorista profissional credenciado da Mais Mobilidade" 
-                 class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover shadow-md flex-shrink-0">
-            <div>
-              <div class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold mb-2">
-                Motorista Credenciado
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Fabio</h3>
-              <p class="text-slate-600 text-sm leading-relaxed">
-                Motorista profissional credenciado, com anos de experiência no transporte urbano do ABC Paulista e Grande SP. Foco absoluto no atendimento humano, pontualidade e dedicação.
-              </p>
+          <!-- Card 1: 100% Credenciados -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all group flex flex-col items-center md:items-start text-center md:text-left w-full">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0 shrink-0">
+              <svg class="w-6 h-6 sm:w-7 sm:h-7 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 3h3"/>
+              </svg>
             </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">100% Credenciados</h3>
+            <p class="text-slate-600 text-sm leading-relaxed text-center md:text-left">
+              Nossos motoristas possuem todas as licenças e alvarás municipais exigidos para o transporte de passageiros.
+            </p>
           </div>
 
-          <!-- Motorista 2 (Parceiro Credenciado) -->
-          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
-            <img id="driver-photo-2"
-                 src="./assets/images/driver-2.jpg" 
-                 alt="Foto do motorista parceiro credenciado da Mais Mobilidade" 
-                 class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover shadow-md flex-shrink-0">
-            <div>
-              <div class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold mb-2">
-                Motorista Credenciado
-              </div>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">Motorista Parceiro</h3>
-              <p class="text-slate-600 text-sm leading-relaxed">
-                Motorista profissional parceiro credenciado, altamente pontual e especializado no auxílio atencioso a passageiros que buscam máxima tranquilidade.
-              </p>
+          <!-- Card 2: Frota Fixa e Segura -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all group flex flex-col items-center md:items-start text-center md:text-left w-full">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0 shrink-0">
+              <svg class="w-6 h-6 sm:w-7 sm:h-7 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
             </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">Frota Fixa e Segura</h3>
+            <p class="text-slate-600 text-sm leading-relaxed text-center md:text-left">
+              Você sempre será atendido pela mesma equipe, eliminando a insegurança da rotatividade dos aplicativos.
+            </p>
+          </div>
+
+          <!-- Card 3: Perfil Humanizado -->
+          <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all group flex flex-col items-center md:items-start text-center md:text-left w-full">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-5 sm:mb-6 group-hover:scale-110 transition-transform mx-auto md:mx-0 shrink-0">
+              <svg class="w-6 h-6 sm:w-7 sm:h-7 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 text-center md:text-left">Perfil Humanizado</h3>
+            <p class="text-slate-600 text-sm leading-relaxed text-center md:text-left">
+              Selecionados pela paciência, empatia e experiência no trato com idosos e pessoas com mobilidade reduzida.
+            </p>
           </div>
 
         </div>
@@ -365,73 +373,73 @@
     </section>
 
     <!-- 6. DÚVIDAS FREQUENTES (FAQ Sanfona) & CHAMADA FINAL -->
-    <section class="py-16 bg-white border-t border-slate-100">
+    <section class="py-12 sm:py-16 bg-white border-t border-slate-100 w-full overflow-hidden">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center mb-12">
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+        <div class="text-center mb-10 sm:mb-12 flex flex-col items-center justify-center">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight text-center">
             Dúvidas Frequentes
           </h2>
-          <p class="mt-2 text-slate-600">
+          <p class="mt-2 text-sm sm:text-base text-slate-600 text-center">
             Respostas rápidas para as principais perguntas dos nossos clientes.
           </p>
         </div>
 
         <!-- FAQ Accordion -->
-        <div class="space-y-4 mb-16">
+        <div class="space-y-3 sm:space-y-4 mb-12 sm:mb-16 w-full">
           
-          <div class="faq-item bg-slate-50 border border-slate-200/80 p-5 rounded-2xl">
+          <div class="faq-item bg-slate-50 border border-slate-200/80 p-4 sm:p-5 rounded-2xl">
             <details class="group">
-              <summary class="flex items-center justify-between font-bold text-slate-900 text-base sm:text-lg">
-                <span>Como funciona o tempo de espera nas consultas?</span>
-                <span class="faq-icon ml-4 flex-shrink-0 transition-transform duration-300 text-emerald-600">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              <summary class="flex items-center justify-between font-bold text-slate-900 text-sm sm:text-lg cursor-pointer select-none text-left">
+                <span class="pr-4">Como funciona o tempo de espera nas consultas?</span>
+                <span class="faq-icon ml-auto shrink-0 transition-transform duration-300 text-emerald-600">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </span>
               </summary>
-              <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              <p class="mt-3 sm:mt-4 text-slate-600 text-xs sm:text-base leading-relaxed text-left">
                 O motorista aguarda no local durante toda a consulta ou procedimento, garantindo que o retorno ocorra no momento exato em que você finalizar, sem necessidade de esperar um novo carro chegar.
               </p>
             </details>
           </div>
 
-          <div class="faq-item bg-slate-50 border border-slate-200/80 p-5 rounded-2xl">
+          <div class="faq-item bg-slate-50 border border-slate-200/80 p-4 sm:p-5 rounded-2xl">
             <details class="group">
-              <summary class="flex items-center justify-between font-bold text-slate-900 text-base sm:text-lg">
-                <span>Posso agendar uma viagem com dias de antecedência?</span>
-                <span class="faq-icon ml-4 flex-shrink-0 transition-transform duration-300 text-emerald-600">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              <summary class="flex items-center justify-between font-bold text-slate-900 text-sm sm:text-lg cursor-pointer select-none text-left">
+                <span class="pr-4">Posso agendar uma viagem com dias de antecedência?</span>
+                <span class="faq-icon ml-auto shrink-0 transition-transform duration-300 text-emerald-600">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </span>
               </summary>
-              <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-                Sim! Incentivamos o agendamento prévio. Assim você garante o horário fixo reservado exclusivamente para você, seja para uma consulta na próxima semana ou uma viagem de aeroporto.
+              <p class="mt-3 sm:mt-4 text-slate-600 text-xs sm:text-base leading-relaxed text-left">
+                Sim! Incentivamos o agendamento prévio. Assim você garante o horário fixo reservado exclusivamente para você, seja para uma consulta na próxima semana ou uma viagem.
               </p>
             </details>
           </div>
 
-          <div class="faq-item bg-slate-50 border border-slate-200/80 p-5 rounded-2xl">
+          <div class="faq-item bg-slate-50 border border-slate-200/80 p-4 sm:p-5 rounded-2xl">
             <details class="group">
-              <summary class="flex items-center justify-between font-bold text-slate-900 text-base sm:text-lg">
-                <span>Quais as formas de pagamento aceitas?</span>
-                <span class="faq-icon ml-4 flex-shrink-0 transition-transform duration-300 text-emerald-600">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              <summary class="flex items-center justify-between font-bold text-slate-900 text-sm sm:text-lg cursor-pointer select-none text-left">
+                <span class="pr-4">Quais as formas de pagamento aceitas?</span>
+                <span class="faq-icon ml-auto shrink-0 transition-transform duration-300 text-emerald-600">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </span>
               </summary>
-              <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              <p class="mt-3 sm:mt-4 text-slate-600 text-xs sm:text-base leading-relaxed text-left">
                 Aceitamos PIX, cartões de crédito/débito de todas as bandeiras e dinheiro em espécie.
               </p>
             </details>
           </div>
 
-          <div class="faq-item bg-slate-50 border border-slate-200/80 p-5 rounded-2xl">
+          <div class="faq-item bg-slate-50 border border-slate-200/80 p-4 sm:p-5 rounded-2xl">
             <details class="group">
-              <summary class="flex items-center justify-between font-bold text-slate-900 text-base sm:text-lg">
-                <span>O serviço atende em quais regiões?</span>
-                <span class="faq-icon ml-4 flex-shrink-0 transition-transform duration-300 text-emerald-600">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              <summary class="flex items-center justify-between font-bold text-slate-900 text-sm sm:text-lg cursor-pointer select-none text-left">
+                <span class="pr-4">O serviço atende em quais regiões?</span>
+                <span class="faq-icon ml-auto shrink-0 transition-transform duration-300 text-emerald-600">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </span>
               </summary>
-              <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-                Nossa base principal de atendimento é a região do <strong>ABC Paulista</strong> (Santo André, São Bernardo, São Caetano, Diadema e Mauá), atendendo corridas com destinos em toda a <strong>Região Metropolitana de São Paulo</strong>, além de viagens sob consulta para o litoral e aeroportos (Guarulhos e Congonhas).
+              <p class="mt-3 sm:mt-4 text-slate-600 text-xs sm:text-base leading-relaxed text-left">
+                Nossa base principal de atendimento atende corridas com destinos em toda a região, além de viagens sob consulta para outras áreas e aeroportos.
               </p>
             </details>
           </div>
@@ -439,16 +447,16 @@
         </div>
 
         <!-- Banner de Chamada Final (Conversion Boost) -->
-        <div class="bg-gradient-to-br from-emerald-600 to-teal-700 text-white rounded-3xl p-8 sm:p-12 text-center shadow-xl shadow-emerald-700/20">
-          <h3 class="text-2xl sm:text-3xl font-extrabold mb-4">Precisa agendar um transporte seguro?</h3>
-          <p class="text-emerald-100 text-base sm:text-lg mb-8 max-w-xl mx-auto">
-            Fale conosco agora pelo WhatsApp no <strong class="text-white underline decoration-emerald-300">(11) 97713-9747</strong> e solicite um agendamento ou cotação.
+        <div class="bg-gradient-to-br from-emerald-600 to-teal-700 text-white rounded-3xl p-6 sm:p-12 text-center shadow-xl shadow-emerald-700/20 flex flex-col items-center justify-center w-full">
+          <h3 class="text-xl sm:text-3xl font-extrabold mb-3 sm:mb-4 text-center">Precisa agendar um transporte seguro?</h3>
+          <p class="text-emerald-100 text-sm sm:text-lg mb-6 sm:mb-8 max-w-xl mx-auto text-center">
+            Fale conosco agora pelo WhatsApp no <strong class="text-white underline decoration-emerald-300">(11) 97713-9747</strong> e solicite um agendamento.
           </p>
           <a href="https://wa.me/5511977139747?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mais%20Mobilidade%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20um%20agendamento/transporte." 
              target="_blank" 
              rel="noopener noreferrer"
-             class="inline-flex items-center gap-3 bg-white text-emerald-800 hover:bg-slate-100 font-extrabold text-lg px-8 py-4 rounded-2xl shadow-lg transition-transform hover:-translate-y-0.5">
-            <svg class="w-6 h-6 fill-current text-emerald-600" viewBox="0 0 24 24">
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white text-emerald-800 hover:bg-slate-100 font-extrabold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-lg transition-transform hover:-translate-y-0.5">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current text-emerald-600 shrink-0" viewBox="0 0 24 24">
               <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.154 4.215 4.297-1.127z"/>
             </svg>
             Conversar no WhatsApp
@@ -460,18 +468,18 @@
   </main>
 
   <!-- 7. RODAPÉ INSTITUCIONAL -->
-  <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+  <footer class="bg-slate-950 text-slate-400 py-10 sm:py-12 border-t border-slate-800 w-full overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800 text-center md:text-left">
         
-        <div class="flex items-center gap-3">
-          <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-sm">
+        <div class="flex items-center justify-center md:justify-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-sm shrink-0">
             M+
           </div>
           <span class="font-extrabold text-xl text-white">Mais<span class="text-emerald-500">Mobilidade</span></span>
         </div>
 
-        <div class="text-center md:text-right text-xs text-slate-400 space-y-1">
+        <div class="text-center md:text-right text-xs sm:text-sm text-slate-400 space-y-1">
           <p class="font-medium text-slate-300">Táxi Credenciado e Regulamentado</p>
           <p>Serviço de Transporte Urbano & Acompanhamento de Mobilidade</p>
         </div>
@@ -479,9 +487,9 @@
       </div>
 
       <!-- Aviso Jurídico / Operacional Discreto -->
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-slate-500">
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] sm:text-[12px] text-slate-500 text-center md:text-left">
         <p>© 2026 Mais Mobilidade. Todos os direitos reservados.</p>
-        <p class="max-w-xl text-center sm:text-right leading-relaxed bg-slate-900/50 p-2.5 rounded-lg border border-slate-800/80">
+        <p class="max-w-xl leading-relaxed bg-slate-900/50 p-3 rounded-lg border border-slate-800/80 w-full md:w-auto text-center md:text-left">
           <strong class="text-slate-400">Aviso legal:</strong> Prestamos serviço de acompanhamento e suporte de mobilidade urbana; não realizamos procedimentos de enfermagem ou cuidados médicos.
         </p>
       </div>
@@ -494,8 +502,8 @@
     <a href="https://wa.me/5511977139747?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mais%20Mobilidade%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20um%20agendamento/transporte." 
        target="_blank" 
        rel="noopener noreferrer"
-       class="flex items-center justify-center gap-3 bg-emerald-600 active:bg-emerald-700 text-white font-extrabold py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-600/30 text-base">
-      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+       class="flex items-center justify-center gap-2 bg-emerald-600 active:bg-emerald-700 text-white font-extrabold py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-600/30 text-sm sm:text-base w-full">
+      <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.154 4.215 4.297-1.127z"/>
       </svg>
       Pedir Transporte no WhatsApp
@@ -505,3 +513,4 @@
   <script src="./src/app.js"></script>
 </body>
 </html>
+
